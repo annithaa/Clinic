@@ -1,0 +1,122 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom Font Classes */
+.font-poppins {
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+
+::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #94a3b8;
+}
+
+/* Smooth Transitions */
+* {
+    transition-property: background-color, border-color, color, fill, stroke;
+    transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+    transition-duration: 150ms;
+}
+
+/* Card Hover Effects */
+.card-hover {
+    @apply transition-all duration-300;
+}
+
+.card-hover:hover {
+    @apply shadow-xl -translate-y-0.5;
+}
+
+/* Gradient Text */
+.gradient-text {
+    @apply bg-gradient-to-r from-blue-600 to-teal-500 bg-clip-text text-transparent;
+}
+
+/* Glass Effect */
+.glass {
+    @apply bg-white/70 backdrop-blur-md border border-white/20 shadow-lg;
+}
+
+/* Status Badges */
+.status-badge {
+    @apply inline-flex items-center px-2.5 py-1 rounded-full text-xs font-medium;
+}
+
+.status-badge-pending {
+    @apply status-badge bg-amber-100 text-amber-800;
+}
+
+.status-badge-approved {
+    @apply status-badge bg-blue-100 text-blue-800;
+}
+
+.status-badge-completed {
+    @apply status-badge bg-green-100 text-green-800;
+}
+
+.status-badge-cancelled {
+    @apply status-badge bg-red-100 text-red-800;
+}
+
+/* Form Input Styles */
+.form-input {
+    @apply w-full rounded-xl border-gray-200 bg-gray-50/50 focus:border-blue-500 focus:ring-blue-500 transition-all duration-200;
+}
+
+.form-input:hover {
+    @apply border-gray-300 bg-gray-50;
+}
+
+/* Button Styles */
+.btn-primary {
+    @apply inline-flex items-center px-6 py-3 bg-gradient-to-r from-blue-500 to-teal-400 text-white font-medium rounded-xl hover:shadow-lg hover:from-blue-600 hover:to-teal-500 transition-all duration-200;
+}
+
+.btn-secondary {
+    @apply inline-flex items-center px-4 py-2 text-sm font-medium text-gray-700 bg-white border border-gray-200 rounded-xl hover:bg-gray-50 hover:border-gray-300 transition-all duration-200;
+}
+
+/* Table Styles */
+.table-container {
+    @apply overflow-x-auto rounded-xl;
+}
+
+.table-header {
+    @apply text-left text-xs font-medium text-gray-500 uppercase tracking-wider px-4 py-3 bg-gray-50/50;
+}
+
+.table-cell {
+    @apply px-4 py-3 text-sm text-gray-600;
+}
+
+/* Animation Delays */
+.animation-delay-100 { animation-delay: 0.1s; }
+.animation-delay-200 { animation-delay: 0.2s; }
+.animation-delay-300 { animation-delay: 0.3s; }
+.animation-delay-400 { animation-delay: 0.4s; }
+.animation-delay-500 { animation-delay: 0.5s; }
+
+/* Print Styles */
+@media print {
+    nav, footer, .no-print {
+        display: none !important;
+    }
+    body {
+        background: white !important;
+    }
+}
